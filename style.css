@@ -70,9 +70,10 @@ ul li a{
 
 }
 .icons img{
-    width: 45px;
-    transition: all 0.4s ease;
+    width: 50px;
+    transition: all 0.3s ease;
     cursor: pointer;
+    margin: 5px;
 }
 .icons img:hover{
     transform: scale(1.2);
