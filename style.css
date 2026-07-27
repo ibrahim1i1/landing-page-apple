@@ -78,3 +78,54 @@ ul li a{
 .icons img:hover{
     transform: scale(1.2);
 }
+@media (max-width: 700px){
+    .content{
+     display: flex;
+    flex-direction: column-reverse;
+    }
+    .content .image img{
+        margin-top: 13rem;
+    }
+    .content .text{
+    width: 60%;
+    }
+    .content .text h2{
+        margin-top: 3rem;
+        font-size: 2rem;
+        position: absolute;
+        top: 6rem;
+    }
+    .content .text p{
+        margin: 4rem 0 2rem;
+
+    }
+}
+@media (max-width: 644px){
+    .container .icons{
+        display: flex;
+        flex-direction: row;
+
+    }
+}
+@media (max-width: 556px){
+    .content .text{
+    color: #fff;
+    width: 80%;
+    }
+}
+@media (max-width: 462px){
+    .content .text{
+    color: #fff;
+    width: 100%;
+    }
+    .content .image img{
+        margin-top: 7rem;
+    width: 140px;
+    }
+    .active{
+        display: none;
+    }
+    .content .text h2{
+        font-size: 1.8rem;
+    }
+}
